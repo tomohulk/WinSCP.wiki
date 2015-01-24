@@ -21,8 +21,8 @@
     FilePermissions : ---------
     IsDirectory     : True
 .EXAMPLE
-    $session = New-WinSCPSessionOptions -Hostname myftphost.org -Username ftpuser -password "FtpUserPword" -SshHostKeyFingerprint "ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx" | Open-WinSCPSession
-    New-WinSCPDirectory -WinSCPSession $session -Path "rDir/rSubDir"
+    PS C:\> $session = New-WinSCPSessionOptions -Hostname myftphost.org -Username ftpuser -password "FtpUserPword" -SshHostKeyFingerprint "ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx" | Open-WinSCPSession
+    PS C:\> New-WinSCPDirectory -WinSCPSession $session -Path "rDir/rSubDir"
 
     Name            : /rDir/rSubDir
     FileType        : D
