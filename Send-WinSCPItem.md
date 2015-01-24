@@ -1,0 +1,35 @@
+```
+.SYNOPSIS
+    Send file(s) to an active WinSCP Session.
+.DESCRIPTION
+    After creating a valid WinSCP Session, this function can be used to send file(s).
+.INPUTS
+    WinSCP.Session.
+.OUTPUTS
+    WinSCP.TransferOperationResult.
+.PARAMETER WinSCPSession
+    A valid open WinSCP.Session, returned from Open-WinSCPSession.
+.PARAMETER LocalPath
+    Full path to local file or directory to upload. Filename in the path can be replaced with Windows wildcard to select multiple files. When file name is omitted (path ends with backslash), all files and subdirectories in the local directory are uploaded.
+.PARAMETER RemotePath
+    Full path to upload the file to. When uploading multiple files, the filename in the path should be replaced with ConvertTo-WinSCPEscapedString or omitted (path ends with slash). 
+.PARAMETER Remove
+    When present, deletes source local file(s) after transfer.
+.PARAMETER TransferOptions
+    Transfer options. Defaults to null, what is equivalent to New-TransferOptions.
+.EXAMPLE
+    PS C:\> Open-WinSCPSession -SessionOptions (New-WinSCPSessionOptions -Hostname myftphost.org -Username ftpuser -password "FtpUserPword" -Protocol Ftp) | Send-WinSCPItem -LocalPath "C:\lDir\lFile.txt" -RemotePath "rDir/rFile.txt"
+    
+    Transfers           Failures IsSuccess
+    ---------           -------- ---------
+    {C:\lDir\lFile.txt} {}       True 
+.EXAMPLE
+    $session = New-WinSCPSessionOptions -Hostname myftphost.org -Username ftpuser -password "FtpUserPword" -SshHostKeyFingerprint "ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx" | Open-WinSCPSession
+    Send-WinSCPItem -WinSCPSession $session -LocalPath "C:\lDir\lFile.txt" -RemotePath "rDir/rFile.txt" -Remove
+.NOTES
+    If the WinSCPSession is piped into this command, the connection will be disposed upon completion of the command.
+.LINK
+    http://dotps1.github.io
+.LINK
+    http://winscp.net/eng/docs/library_session_putfiles
+```
