@@ -12,7 +12,7 @@
 .PARAMETER Path
      A full path to a remote file to calculate a checksum for.  
 .EXAMPLE
-    PS C:\> Get-WinSCPFileChecksum -Algorithm 'sha-1' -Path './rDir/file.txt
+    PS C:\> Get-WinSCPFileChecksum -WinSCPSession $session -Algorithm 'sha-1' -Path './rDir/file.txt
 .NOTES
 .LINK
     http://dotps1.github.io/WinSCP
