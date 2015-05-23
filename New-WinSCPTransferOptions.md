@@ -11,6 +11,12 @@
     http://winscp.net/eng/docs/file_mask
 .PARAMETER FilePermissions
     Permissions to applied to a remote file (used for uploads only).
+.PARAMETER State
+    Sets what files will be transferred with resume support/to temporary filename. Use TransferResumeSupportState.Default for built-in default (currently all files above 100 KB), TransferResumeSupportState.On for all files, TransferResumeSupportState.Off for no file (turn off) or TransferResumeSupportState.Smart for all files above threshold (see Threshold).
+.PARAMETER Threshold
+    Threshold (in KB) for State.Smart mode.
+.PARAMETER SpeedLimit
+     Limit transfer speed (in KB/s).
 .PARAMETER PreserveTimeStamp
     Preserve timestamp (set last write time of destination file to that of source file). Defaults to true.
 .PARAMETER TransferMode
@@ -33,7 +39,7 @@
     ResumeSupport     : default
 .NOTES
 .LINK
-    http://dotps1.github.io
+    http://dotps1.github.io/WinSCP
 .LINK
     http://winscp.net/eng/docs/library_transferoptions
 ```
