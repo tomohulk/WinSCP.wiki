@@ -25,7 +25,7 @@
     Fingerprint of SSH server host key (or several alternative fingerprints separated by semicolon). It makes WinSCP automatically accept host key with the fingerprint. Mandatory for SFTP/SCP protocol.
 .PARAMETER SshPrivateKeyPath 
     Full path to private key file.
-.PARAMETER SshPrivateKeyPassphrase
+.PARAMETER SshPrivateKeySecurePassphrase
     Passphrase for encrypted private keys.
 .PARAMETER TlsHostCertificateFingerprint
     Fingerprint of FTPS/WebDAVS server TLS/SSL certificate to be automatically accepted (useful for certificates signed by untrusted authority).
