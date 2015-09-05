@@ -1,6 +1,6 @@
 ##Syntax
 ```PowerShell
-Get-WinSCPChildItem -WinSCPSession <WinSCP.Session> [-Path <String>] [-Filter <String>] [-Recurse] [ <CommonParameters>]
+Get-WinSCPChildItem -WinSCPSession <WinSCP.Session> [-Path <String[]>] [-Filter <String>] [-Recurse] [ <CommonParameters>]
 ```
 
 ##Comment Based Help
