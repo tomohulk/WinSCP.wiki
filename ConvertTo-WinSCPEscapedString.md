@@ -26,18 +26,23 @@ ConvertTo-WinSCPEscapedString -FileMask <String> [ <CommonParameters>]
   File path to convert.
 
 * _EXAMPLE_
+```
+    PS C:\> ConvertTo-WinSCPEscapedString -FileMask 'FileWithA*InName.txt'
 
-  PS C:\> ConvertTo-WinSCPEscapedString -FileMask 'FileWithA*InName.txt'
-
-  FileWithA[*]InName.txt
+    FileWithA[*]InName.txt
+```
 
 * _EXAMPLE_
+```
+    PS C:\> $credential = Get-Credential
+    PS C:\> $session = New-WinSCPSession -Credential $credential -Hostname 'myftphost.org' -SshHostKeyFingerprint 'ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx'
+    PS C:\> $searchString = ConvertTo-WinSCPEscapedString -FileMask 'FileWithA*InName.txt'
+    PS C:\> Receive-WinSCPItem -WinSCPSession $session -RemoteItem "/rDir/$searchString" -LocalItem 'C:\lDir\'
 
-  PS C:\> $session = New-WinSCPSession -Hostname 'myftphost.org' -UserName 'ftpuser' -Password 'FtpUserPword' -SshHostKeyFingerprint 'ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx'
-  
-  PS C:\> $searchString = ConvertTo-WinSCPEscapedString -FileMask 'FileWithA*InName.txt'
-    Receive-WinSCPItem -WinSCPSession $session -RemoteItem "/rDir/$searchString" -LocalItem 'C:\lDir\'
-
+    Transfers                    Failures IsSuccess
+    ---------                    -------- ---------
+    {/rDir/FileWithA*InName.txt} {}       True
+```
 * _NOTES_
 
   Useful with Send-WinSCPItem, Receive-WinSCPItem, Remove-WinSCPItem cmdlets.
