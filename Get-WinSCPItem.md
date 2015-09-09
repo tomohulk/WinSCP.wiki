@@ -1,7 +1,9 @@
+##Syntax
 ```PowerShell
 Get-WinSCPItem -WinSCPSession <Session> [-Path <String>] [ <CommonParameters>]
 ```
 
+##Comment Based Help
 * _SYNOPSIS_
     
   Retrieves information about a File or Directory from an active WinSCP Session.
