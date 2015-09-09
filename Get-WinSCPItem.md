@@ -1,6 +1,6 @@
 ##Syntax
 ```PowerShell
-Get-WinSCPItem -WinSCPSession <Session> [-Path <String>] [ <CommonParameters>]
+Get-WinSCPItem -WinSCPSession <Session> [-Path <String[]>] [ <CommonParameters>]
 ```
 
 ##Comment Based Help
