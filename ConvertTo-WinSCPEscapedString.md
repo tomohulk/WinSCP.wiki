@@ -26,14 +26,14 @@ ConvertTo-WinSCPEscapedString -FileMask <String> [ <CommonParameters>]
   File path to convert.
 
 * _EXAMPLE_
-```
+```PowerShell
     PS C:\> ConvertTo-WinSCPEscapedString -FileMask 'FileWithA*InName.txt'
 
     FileWithA[*]InName.txt
 ```
 
 * _EXAMPLE_
-```
+```PowerShell
     PS C:\> $credential = Get-Credential
     PS C:\> $session = New-WinSCPSession -Credential $credential -Hostname 'myftphost.org' -SshHostKeyFingerprint 'ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx'
     PS C:\> $searchString = ConvertTo-WinSCPEscapedString -FileMask 'FileWithA*InName.txt'
