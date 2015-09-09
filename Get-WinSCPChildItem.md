@@ -1,6 +1,6 @@
 ##Syntax
 ```PowerShell
-Get-WinSCPChildItem -WinSCPSession <WinSCP.Session> [-Path <String[]>] [-Filter <String>] [-Recurse] [ <CommonParameters>]
+Get-WinSCPChildItem -WinSCPSession <Session> [-Path <String[]>] [-Filter <String>] [-Recurse] [ <CommonParameters>]
 ```
 
 ##Comment Based Help
@@ -39,7 +39,7 @@ Get-WinSCPChildItem -WinSCPSession <WinSCP.Session> [-Path <String[]>] [-Filter 
   Return items from all subdirectories.
 
 * _EXAMPLE_
-```
+```PowerShell
     PS C:\> New-WinSCPSession -Credential (New-Object -TypeName System.Managemnet.Automation.PSCredential -ArgumentList $env:USERNAME, (New-Object -TypeName System.Security.SecureString)) -HostName $env:COMPUTERNAME -Protocol Ftp | Get-WinSCPChildItem -Path '/rDir/'
     
        Directory: /rDir
@@ -50,7 +50,7 @@ Get-WinSCPChildItem -WinSCPSession <WinSCP.Session> [-Path <String[]>] [-Filter 
     -             1/1/2015 12:00:00 AM          0 rTextFile.txt 
 ``` 
 * _EXAMPLE_
-```
+```PowerShell
     PS C:\> $credential = Get-Credential
     PS C:\> $session = New-WinSCPSession -Credential $credential -Hostname 'myftphost.org' -SshHostKeyFingerprint 'ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx'
     PS C:\> Get-WinSCPChildItem -WinSCPSession $session -Path '/rDir/' -Recurse
