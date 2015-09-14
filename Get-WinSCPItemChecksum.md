@@ -1,6 +1,6 @@
 ##Syntax
 ```PowerShell
-Get-WinSCPFileChecksum -WinSCPSession <WinSCP.Session> -Algorithm <String> -Path <String[]> [ <CommonParameters>]
+Get-WinSCPItemChecksum -WinSCPSession <WinSCP.Session> -Algorithm <String> -Path <String[]> [ <CommonParameters>]
 ```
 
 ##Comment Based Help
