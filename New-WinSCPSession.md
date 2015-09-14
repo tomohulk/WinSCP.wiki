@@ -1,3 +1,9 @@
+##Syntax
+```PowerShell
+New-WinSCPSession -HostName <String> [-Credential <PSCredential>] [-FtpMode <FtpMode>] [-FtpSecure <FtpSecure>] [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecureityAndAcceptAnyTlsHostCertificate] [-PortNumber <Int>] [-Protocol <FTP | SFTP | Webdav | SCP>] [-SshHostKeyFingerprint <String>] [-SshPrivateKeyPath <String>] [-SshPrivateKeySecurePassphrase <SecureString>] [-TimeOut <TimeSpan>] [-WebdavSecure] [-WebdavRoot] [-RawSettings <HashTable>] [-DebugLogPath <String>] [-SessionLogPath <String>] [-RecconectTime <TimeSpan>] [-FileTransferProgress <ScriptBlock>] [ <CommonParameters]
+```
+
+#Comment Based Help
 ```
 .SYNOPSIS
     Defines information to allow an automatic connection and authentication of the session.
