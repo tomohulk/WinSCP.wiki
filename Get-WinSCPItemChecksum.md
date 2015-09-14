@@ -19,7 +19,7 @@ Get-WinSCPItemChecksum -WinSCPSession <WinSCP.Session> -Algorithm <String> -Path
     
   System.String.
 
-* _ OUTPUTS_
+* _OUTPUTS_
    
   System.Array.
 
