@@ -78,7 +78,9 @@ New-WinSCPTransferOption [-FileMask <String>] [-FilePermissions <FilePermissions
   New-WinSCPTransferOption is equivialnt to New-Object -TypeName WinSCP.TransferOptions.
 
 * _LINK_
-    http://dotps1.github.io/WinSCP
-.LINK
-    http://winscp.net/eng/docs/library_transferoptions
-```
+
+  http://dotps1.github.io/WinSCP
+
+* _LINK_
+    
+  http://winscp.net/eng/docs/library_transferoptions
