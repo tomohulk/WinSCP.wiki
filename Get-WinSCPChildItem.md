@@ -1,81 +1,165 @@
-##Syntax
-```PowerShell
-Get-WinSCPChildItem -WinSCPSession <Session> [-Path <String[]>] [-Filter <String>] [-Recurse] [ <CommonParameters>]
-```
+<h1 style="text-align: center;"><strong>Get-WinSCPChildItem</strong></h1>
+<h2><strong>Synopsis</strong></h2>
+<p style="margin-left: 40px;">Shows the contents of a remote directory.</p>
+<h2><strong>Syntax</strong></h2>
+<pre style="margin-left: 40px;">Get-WinSCPChildItem [-WinSCPSession] &lt;Session&gt; [[-Path] &lt;String[]&gt;] [[-Filter] &lt;String&gt;] [-Recurse] [-InformationAction &lt;ActionPreference&gt;] [-InformationVariable &lt;String&gt;] [&lt;CommonParameters&gt;]
+</pre>
+<h2><strong>Description</strong></h2>
+<p style="margin-left: 40px;">Displays the contents within a remote directory, including other directories and files.</p>
+<h2><strong>Parameters</strong></h2>
+<h3><strong>-WinSCPSession</strong> <em style="font-weight: 100;">&lt;Session&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">A valid open WinSCP.Session, returned from New-WinSCPSession.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>true</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>true (ByValue)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Path</strong> <em style="font-weight: 100;">&lt;String[]&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Specifies a path to one or more locations. Wildcards are permitted. The default location is the home directory of the user making the connection.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>/</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>true (ByPropertyName)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Filter</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Filter to be applied to returned objects.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>2</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>*</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Recurse</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Return items from all subdirectories.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3>&lt;CommonParameters&gt;</h3>
+<p style="margin-left: 40px;">This cmdlet supports the common parameters: Verbose, Debug,<br />
+ErrorAction, ErrorVariable, WarningAction, WarningVariable,<br />
+OutBuffer, PipelineVariable, and OutVariable. For more information, see<br />
+about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>).</p>
+<h2><strong>Inputs</strong></h2>
+<p style="margin-left: 40px;"><a href="http://winscp.net/eng/docs/library_session">WinSCP.Session</a></p>
+<p style="margin-left: 80px;">
+It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.</p>
+<p style="margin-left: 40px;"><a href="https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx">System.String</a></p>
+<p style="margin-left: 80px;">
 
-##Comment Based Help
-* _SYNOPSIS_
+Represents text as a series of Unicode characters.</p>
+<h2><strong>Outputs</strong></h2>
+<p style="margin-left: 40px;"><a href="https://msdn.microsoft.com/en-us/library/system.array(v=vs.110).aspx">System.Array</a></p>
+<p style="margin-left: 80px;">
+Provides methods for creating, manipulating, searching, and sorting arrays, thereby serving as the base class for all arrays in the common language runtime.</p>
+<h2><strong>Notes</strong></h2>
+<p style="margin-left: 40px;">If the WinSCPSession is piped into this command, the connection will be closed and the object will be disposed upon completion of the command.</p>
+<h2><strong>Examples</strong></h2>
+<h3>EXAMPLE 1</h3>
+<pre style="margin-left: 40px;">PS C:\&gt; New-WinSCPSession -Credential (New-Object -TypeName System.Managemnet.Automation.PSCredential -ArgumentList $env:USERNAME, (New-Object -TypeName System.Security.SecureString)) -HostName $env:COMPUTERNAME -Protocol Ftp | Get-WinSCPChildItem -Path &apos;/rDir/&apos;
 
-  Shows the contents of a remote directory.
+   Directory: /rDir
 
-* _DESCRIPTION_
+FileType             LastWriteTime     Length Name
+--------             -------------     ------ ----
+D             1/1/2015 12:00:00 AM          0 rSubDir
+-             1/1/2015 12:00:00 AM          0 rTextFile.txt</pre>
+<h3>EXAMPLE 2</h3>
+<pre style="margin-left: 40px;">PS C:\&gt; $credential = Get-Credential
+PS C:\&gt; $session = New-WinSCPSession -Credential $credential -Hostname &apos;myftphost.org&apos; -SshHostKeyFingerprint &apos;ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx&apos;
+Get-WinSCPChildItem -WinSCPSession $session -Path &apos;/rDir/&apos; -Recurse
 
-  Displays the contents within a remote directory, including other directories and files.
+   Directory: /rDir
 
-* _INPUTS_
-
-  WinSCP.Session.
-    
-  System.String.
-
-* _OUTPUTS_
-
-  System.Array.
-
-* _PARAMETER_ WinSCPSession
-    
-  A valid open WinSCP.Session, returned from New-WinSCPSession.
-
-* _PARAMETER_ Path
-    
-  Specifies a path to one or more locations. Wildcards are permitted. The default location is the home directory of the user making the connection.
-
-* _PARAMETER_ Filter
-    
-  Filter to be applied to returned objects.
-
-* _PARAMETER_ Recurse
-    
-  Return items from all subdirectories.
-
-* _EXAMPLE_
-```PowerShell
-    PS C:\> New-WinSCPSession -Credential (New-Object -TypeName System.Managemnet.Automation.PSCredential -ArgumentList $env:USERNAME, (New-Object -TypeName System.Security.SecureString)) -HostName $env:COMPUTERNAME -Protocol Ftp | Get-WinSCPChildItem -Path '/rDir/'
-    
-       Directory: /rDir
-
-    FileType             LastWriteTime     Length Name                                                                                                                                                                                                                                        
-    --------             -------------     ------ ----                                                                                                                                                                                                                                        
-    D             1/1/2015 12:00:00 AM          0 rSubDir                                                                                                                                                                                                                                     
-    -             1/1/2015 12:00:00 AM          0 rTextFile.txt 
-``` 
-* _EXAMPLE_
-```PowerShell
-    PS C:\> $credential = Get-Credential
-    PS C:\> $session = New-WinSCPSession -Credential $credential -Hostname 'myftphost.org' -SshHostKeyFingerprint 'ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx'
-    PS C:\> Get-WinSCPChildItem -WinSCPSession $session -Path '/rDir/' -Recurse
-
-       Directory: /rDir
-
-    FileType             LastWriteTime     Length Name                                                                                                                                                                                                                                        
-    --------             -------------     ------ ----                                                                                                                                                                                                                                        
-    D             1/1/2015 12:00:00 AM          0 rSubDir                                                                                                                                                                                                                                     
-    -             1/1/2015 12:00:00 AM          0 rTextFile.txt                                                                                                                                                                                                                               
+FileType             LastWriteTime     Length Name
+--------             -------------     ------ ----
+D             1/1/2015 12:00:00 AM          0 rSubDir
+-             1/1/2015 12:00:00 AM          0 rTextFile.txt
 
 
-       Directory: /rDir/rSubDir
+   Directory: /rDir/rSubDir
 
-    FileType             LastWriteTime     Length Name                                                                                                                                                                                                                                        
-    --------             -------------     ------ ----                                                                                                                                                                                                                                        
-    -             1/1/2015 12:00:00 AM          0 rSubDirTextFile.txt
-```
-* _NOTES_
-    
-  If the WinSCPSession is piped into this command, the connection will be closed and the object will be disposed upon completion of the command.
-
-* _LINK_
-    
-  http://dotps1.github.io/WinSCP
-* _LINK_
-
-  http://winscp.net/eng/docs/library_session_listdirectory
+FileType             LastWriteTime     Length Name
+--------             -------------     ------ ----
+-             1/1/2015 12:00:00 AM          0 rSubDirTextFile.txt</pre>
+<h2><strong>Related links</strong></h2>
+<p style="margin-left: 40px;">
+	<a href="http://winscp.net/eng/docs/library_remotefileinfo">RemoteFileInfo Class</a><br />
+	<a href="http://dotps1.github.io/WinSCP">Project Home Page</a><br />
+</p>
