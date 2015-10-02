@@ -1,33 +1,142 @@
-```
-.SYNOPSIS
-    Removes and item from an active WinSCP Session.
-.DESCRIPTION
-    Removes and item, File or Directory from a remote sources.  This action will recurse if a the $Path value is a directory.
-.INPUTS.
-    WinSCP.Session.
-.OUTPUTS.
-    WinSCP.RemovalOperationResult.
-.PARAMETER WinSCPSession
-    A valid open WinSCP.Session, returned from New-WinSCPSession.
-.PARAMETER Path
-    Full path to remote directory followed by slash and wildcard to select files or subdirectories to remove. 
-.EXAMPLE
-    PS C:\> Open-WinSCPSession -SessionOptions (New-WinSCPSessionOptions -Hostname myftphost.org -Username ftpuser -password "FtpUserPword" -Protocol Ftp) | Remove-WinSCPItem -Path "rDir/rFile.txt"
+<h1 style="text-align: center;"><strong>Remove-WinSCPItem</strong></h1>
+<h2><strong>Synopsis</strong></h2>
+<p style="margin-left: 40px;">Removes and item from an active WinSCP Session.</p>
+<h2><strong>Syntax</strong></h2>
+<pre style="margin-left: 40px;">Remove-WinSCPItem [-WinSCPSession] &lt;Session&gt; [-Path] &lt;String[]&gt; [-WhatIf] [-Confirm] [&lt;CommonParameters&gt;]
+</pre>
+<h2><strong>Description</strong></h2>
+<p style="margin-left: 40px;">Removes and item, File or Directory from a remote sources.  This action will recurse if a the $Path value is a directory.</p>
+<h2><strong>Parameters</strong></h2>
+<h3><strong>-WinSCPSession</strong> <em style="font-weight: 100;">&lt;Session&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">A valid open WinSCP.Session, returned from New-WinSCPSession.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>true</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>0</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>true (ByValue)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Path</strong> <em style="font-weight: 100;">&lt;String[]&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Full path to remote directory followed by slash and wildcard to select files or subdirectories to remove.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>true</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>1</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>true (ByPropertyName)</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-WhatIf</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Confirm</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3>&lt;CommonParameters&gt;</h3>
+<p style="margin-left: 40px;">This cmdlet supports the common parameters: Verbose, Debug,<br />
+ErrorAction, ErrorVariable, WarningAction, WarningVariable,<br />
+OutBuffer, PipelineVariable, and OutVariable. For more information, see<br />
+about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>).</p>
+<h2><strong>Inputs</strong></h2>
+<p style="margin-left: 40px;"><a href="http://winscp.net/eng/docs/library_session">WinSCP.Session</a></p>
+<p style="margin-left: 80px;">
+It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.</p>
+<p style="margin-left: 40px;"><a href="https://msdn.microsoft.com/en-us/library/system.string(v=vs.110).aspx">System.String</a></p>
+<p style="margin-left: 80px;">
 
-    Removals                  Failures IsSuccess
-    --------                  -------- ---------
-    {/rDir/rSubDir/rFile.txt} {}       True
-.EXAMPLE
-    PS C:\> $session = New-WinSCPSessionOptions -Hostname myftphost.org -Username ftpuser -password "FtpUserPword" -SshHostKeyFingerprint "ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx" | Open-WinSCPSession
-    PS C:\> Remove-WinSCPItem -WinSCPSession $session -Path "rDir/rFile.txt"
-
-    Removals                  Failures IsSuccess
-    --------                  -------- ---------
-    {/rDir/rSubDir/rFile.txt} {}       True
-.NOTES
-    If the WinSCPSession is piped into this command, the connection will be disposed upon completion of the command.
-.LINK
-    http://dotps1.github.io
-.LINK
-    http://winscp.net/eng/docs/library_session_removefiles
-```
+Represents text as a series of Unicode characters.</p>
+<h2><strong>Outputs</strong></h2>
+<p style="margin-left: 40px;"><a href="https://msdn.microsoft.com/en-us/library/system.void(v=vs.110).aspx">System.Void</a></p>
+<p style="margin-left: 80px;">
+Specifies a return value type for a method that does not return a value.</p>
+<h2><strong>Notes</strong></h2>
+<p style="margin-left: 40px;">If the WinSCPSession is piped into this command, the connection will be closed and the object will be disposed upon completion of the command.</p>
+<h2><strong>Examples</strong></h2>
+<h3>EXAMPLE 1</h3>
+<pre style="margin-left: 40px;">PS C:\&gt; New-WinSCPSession -Credential (New-Object -TypeName System.Managemnet.Automation.PSCredential -ArgumentList $env:USERNAME, (New-Object -TypeName System.Security.SecureString)) -HostName $env:COMPUTERNAME -Protocol Ftp | Remove-WinSCPItem -Path &quot;/rDir/rFile.txt&quot;</pre>
+<h3>EXAMPLE 2</h3>
+<pre style="margin-left: 40px;">PS C:\&gt; $credential = Get-Credential
+PS C:\&gt; $session = New-WinSCPSession -Credential $credential -Hostname &apos;myftphost.org&apos; -SshHostKeyFingerprint &apos;ssh-rsa 1024 xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx&apos;
+PS C:\&gt; Remove-WinSCPItem -WinSCPSession $session -Path &quot;/rDir/rFile.txt&quot;</pre>
+<h2><strong>Related links</strong></h2>
+<p style="margin-left: 40px;">
+	<a href="http://winscp.net/eng/docs/library_session_removefiles">RemoveFiles Method</a><br />
+	<a href="http://dotps1.github.io/WinSCP">Project Home Page</a><br />
+</p>
