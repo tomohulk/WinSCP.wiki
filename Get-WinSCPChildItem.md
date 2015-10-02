@@ -2,7 +2,7 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Shows the contents of a remote directory.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">Get-WinSCPChildItem [-WinSCPSession] &lt;Session&gt; [[-Path] &lt;String[]&gt;] [[-Filter] &lt;String&gt;] [-Recurse] [-InformationAction &lt;ActionPreference&gt;] [-InformationVariable &lt;String&gt;] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">Get-WinSCPChildItem [-WinSCPSession] &lt;Session&gt; [[-Path] &lt;String[]&gt;] [[-Filter] &lt;String&gt;] [-Recurse] [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Displays the contents within a remote directory, including other directories and files.</p>
