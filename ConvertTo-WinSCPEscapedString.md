@@ -2,12 +2,12 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Converts the special characters in string.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">ConvertTo-WinSCPEscapedString [-FileMask] &lt;String&gt; [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">ConvertTo-WinSCPEscapedString [-FileMask] &lt;String[]&gt; [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Escapes special characters so they are not misinterpreted as wildcards or other special characters.</p>
 <h2><strong>Parameters</strong></h2>
-<h3><strong>-FileMask</strong> <em style="font-weight: 100;">&lt;String&gt;</em></h3>
+<h3><strong>-FileMask</strong> <em style="font-weight: 100;">&lt;String[]&gt;</em></h3>
 <p style="margin-left: 40px; text-align: left;">File path to convert.</p>
 <table border="1" style="margin-left: 40px;">
 	<tbody>
@@ -25,7 +25,7 @@
 		</tr>
 		<tr>
 			<td>Accept pipeline input?</td>
-			<td>true (ByValue)</td>
+			<td>true (ByValue, ByPropertyName)</td>
 		</tr>
 		<tr>
 			<td>Accept wildcard characters?</td>
