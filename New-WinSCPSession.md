@@ -2,7 +2,7 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Defines information to allow an automatic connection and authentication of the session.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">New-WinSCPSession [[-Credential] &lt;PSCredential&gt;] [[-FtpMode] &lt;FtpMode&gt;] [[-FtpSecure] &lt;FtpSecure&gt;] [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecureityAndAcceptAnyTlsHostCertificate] [-HostName] &lt;String&gt; [[-PortNumber] &lt;Int32&gt;] [[-Protocol] &lt;Protocol&gt;] [[-SshHostKeyFingerprint] &lt;String[]&gt;] [[-SshPrivateKeyPath] &lt;String&gt;] [[-SshPrivateKeySecurePassphrase] &lt;SecureString&gt;] [[-TlsHostCertificateFingerprint] &lt;String&gt;] [[-Timeout] &lt;TimeSpan&gt;] [-WebdavSecure] [[-WebdavRoot] &lt;String&gt;] [[-RawSetting] &lt;Hashtable&gt;] [[-DebugLogPath] &lt;String&gt;] [[-SessionLogPath] &lt;String&gt;] [[-ReconnectTime] &lt;TimeSpan&gt;] [[-FileTransferProgress] &lt;ScriptBlock&gt;] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">New-WinSCPSession [[-Credential] &lt;PSCredential&gt;] [[-FtpMode] &lt;FtpMode&gt;] [[-FtpSecure] &lt;FtpSecure&gt;] [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecureityAndAcceptAnyTlsHostCertificate] [-HostName] &lt;String&gt; [[-PortNumber] &lt;Int32&gt;] [[-Protocol] &lt;Protocol&gt;] [[-SshHostKeyFingerprint] &lt;String[]&gt;] [[-SshPrivateKeyPath] &lt;String&gt;] [[-SshPrivateKeySecurePassphrase] &lt;SecureString&gt;] [[-TlsHostCertificateFingerprint] &lt;String&gt;] [[-Timeout] &lt;TimeSpan&gt;] [-WebdavSecure] [[-WebdavRoot] &lt;String&gt;] [[-RawSetting] &lt;Hashtable&gt;] [[-DebugLogPath] &lt;String&gt;] [[-SessionLogPath] &lt;String&gt;] [[-ReconnectTime] &lt;TimeSpan&gt;] [[-FileTransferProgress] &lt;ScriptBlock&gt;] [-WhatIf] [-Confirm] [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Defines all settings that can be configured for the WinSCP.SessionOptions Object, then opens and returns the WinSCP.Session Object.</p>
@@ -512,6 +512,56 @@
 		<tr>
 			<td>Position?</td>
 			<td>16</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-WhatIf</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Confirm</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
 		</tr>
 		<tr>
 			<td>Default value</td>
