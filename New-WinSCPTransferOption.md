@@ -2,7 +2,7 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Sets options for file transfers.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">New-WinSCPTransferOption [[-FileMask] &lt;String&gt;] [[-FilePermissions] &lt;FilePermissions&gt;] [-PreserveTimeStamp] [[-State] &lt;TransferResumeSupportState&gt;] [[-Threshold] &lt;Int32&gt;] [[-SpeedLimit] &lt;Int32&gt;] [[-TransferMode] &lt;TransferMode&gt;] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">New-WinSCPTransferOption [[-FileMask] &lt;String&gt;] [[-FilePermissions] &lt;FilePermissions&gt;] [-PreserveTimeStamp] [[-State] &lt;TransferResumeSupportState&gt;] [[-Threshold] &lt;Int32&gt;] [[-SpeedLimit] &lt;Int32&gt;] [[-TransferMode] &lt;TransferMode&gt;] [-WhatIf] [-Confirm] [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Sets available options for file transfers between the client and server.</p>
@@ -178,6 +178,56 @@
 		<tr>
 			<td>Default value</td>
 			<td>(New-Object -TypeName WinSCP.TransferMode)</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-WhatIf</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Confirm</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>Accept pipeline input?</td>
