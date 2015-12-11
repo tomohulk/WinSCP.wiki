@@ -2,7 +2,7 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Creates a directory on an active WinSCP Session.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">New-WinSCPItem [-WinSCPSession] &lt;Session&gt; [[-Path] &lt;String[]&gt;] [[-Name] &lt;String&gt;] [[-ItemType] &lt;String&gt;] [[-Value] &lt;String&gt;] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">New-WinSCPItem [-WinSCPSession] &lt;Session&gt; [[-Path] &lt;String[]&gt;] [[-Name] &lt;String&gt;] [[-ItemType] &lt;String&gt;] [[-Value] &lt;String&gt;] [-Force] [-WhatIf] [-Confirm] [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">After creating a valid WinSCP Session, this function can be used to create new directory or nested directories.</p>
@@ -122,6 +122,82 @@
 		<tr>
 			<td>Position?</td>
 			<td>4</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Force</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<p style="margin-left: 40px; text-align: left;">Will overwrite and existing item of the same name.</p>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-WhatIf</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Confirm</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
 		</tr>
 		<tr>
 			<td>Default value</td>
