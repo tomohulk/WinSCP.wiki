@@ -2,7 +2,7 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Represents *nix-style remote file permissions.</p>
 <h2><strong>Syntax</strong></h2>
-<pre style="margin-left: 40px;">New-WinSCPItemPermission [-GroupExecute] [-GroupRead] [-GroupWrite] [[-Numeric] &lt;Int32&gt;] [[-Octal] &lt;String&gt;] [-OtherExecute] [-OtherRead] [-OtherWrite] [-SetGid] [-SetUid] [-Sticky] [[-Text] &lt;String&gt;] [-UserExecute] [-UserRead] [-UserWrite] [&lt;CommonParameters&gt;]
+<pre style="margin-left: 40px;">New-WinSCPItemPermission [-GroupExecute] [-GroupRead] [-GroupWrite] [[-Numeric] &lt;Int32&gt;] [[-Octal] &lt;String&gt;] [-OtherExecute] [-OtherRead] [-OtherWrite] [-SetGid] [-SetUid] [-Sticky] [[-Text] &lt;String&gt;] [-UserExecute] [-UserRead] [-UserWrite] [-WhatIf] [-Confirm] [&lt;CommonParameters&gt;]
 </pre>
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">Creates a new WinSCP.FilePermmissions object that can be used with Send-WinSCPItem to apply permissions.</p>
@@ -386,6 +386,56 @@
 		<tr>
 			<td>Default value</td>
 			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-WhatIf</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
+		</tr>
+		<tr>
+			<td>Accept pipeline input?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Accept wildcard characters?</td>
+			<td>false</td>
+		</tr>
+	</tbody>
+</table>
+<h3><strong>-Confirm</strong> <em style="font-weight: 100;">&lt;SwitchParameter&gt;</em></h3>
+<table border="1" style="margin-left: 40px;">
+	<tbody>
+		<tr>
+			<td>Required?</td>
+			<td>false</td>
+		</tr>
+		<tr>
+			<td>Position?</td>
+			<td>named</td>
+		</tr>
+		<tr>
+			<td>Default value</td>
+			<td>&nbsp;</td>
 		</tr>
 		<tr>
 			<td>Accept pipeline input?</td>
