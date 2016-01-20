@@ -13,7 +13,7 @@
 	<tbody>
 		<tr>
 			<td>Required?</td>
-			<td>false</td>
+			<td>true</td>
 		</tr>
 		<tr>
 			<td>Position?</td>
@@ -21,7 +21,7 @@
 		</tr>
 		<tr>
 			<td>Default value</td>
-			<td>(Get-Credential)</td>
+			<td></td>
 		</tr>
 		<tr>
 			<td>Accept pipeline input?</td>
