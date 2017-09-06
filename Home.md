@@ -1,1 +1,0 @@
-All documentation has been moved to the [project page](http://dotps1.github.io/WinSCP/cmdlets.html).
