@@ -79,7 +79,7 @@ System.String[]
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/Get-WinSCPItemChecksum.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/Get-WinSCPItemChecksum)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_calculatefilechecksum)
 

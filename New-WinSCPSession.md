@@ -1,7 +1,7 @@
 ﻿# New-WinSCPSession
 
 ## SYNOPSIS
-
+This is the main interface class of the WinSCP assembly.
 
 ## SYNTAX
 
@@ -11,7 +11,8 @@ New-WinSCPSession [-SessionOption] <SessionOptions> [-AdditionalExecutableArgume
 ```
 
 ## DESCRIPTION
-
+This is the main interface class of the WinSCP assembly.
+It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.
 
 ## EXAMPLES
 
@@ -155,7 +156,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/New-WinSCPSession.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPSession)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_open)
 

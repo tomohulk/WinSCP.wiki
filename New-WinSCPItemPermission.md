@@ -290,7 +290,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/New-WinSCPItemPermission.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPItemPermission)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_filepermissions)
 

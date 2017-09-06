@@ -139,7 +139,7 @@ The name must be included or the target page has to end with a slash.
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/Move-WinSCPItem.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/Move-WinSCPItem)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_movefile)
 

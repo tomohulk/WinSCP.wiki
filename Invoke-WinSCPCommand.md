@@ -63,7 +63,7 @@ System.String[]
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/Invoke-WinSCPCommand.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/Invoke-WinSCPCommand)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_executecommand)
 

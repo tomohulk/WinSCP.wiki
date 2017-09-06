@@ -119,7 +119,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/Rename-WinSCPItem.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/Rename-WinSCPItem)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_movefile)
 

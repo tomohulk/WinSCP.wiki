@@ -1,7 +1,7 @@
 ﻿# New-WinSCPSessionOption
 
 ## SYNOPSIS
-
+Defines information to allow an automatic connection and authentication of the session. Is used with the Session.Open and Session.ScanFingerprint methods.
 
 ## SYNTAX
 
@@ -11,7 +11,7 @@ New-WinSCPSessionOption [[-Credential] <PSCredential>] [[-FtpMode] <FtpMode>] [[
 ```
 
 ## DESCRIPTION
-
+Defines information to allow an automatic connection and authentication of the session. Is used with the New-WinSCPSession and Get-WinSCPSshHostKeyFingerprint methods.
 
 ## EXAMPLES
 
@@ -332,7 +332,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/New-WinSCPSessionOption.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPSessionOption)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_sessionoptions)
 

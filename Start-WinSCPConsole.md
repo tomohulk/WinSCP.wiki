@@ -40,7 +40,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/Start-WinSCPConsole.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/Start-WinSCPConsole)
 
 [WinSCP reference:](https://winscp.net/eng/docs/commandline#scripting)
 

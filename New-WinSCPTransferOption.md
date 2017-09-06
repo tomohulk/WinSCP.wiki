@@ -167,7 +167,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[Online version:](https://dotps1.github.io/WinSCP/New-WinSCPTransferOption.html)
+[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPTransferOption)
 
 [WinSCP reference:](https://winscp.net/eng/docs/library_transferoptions)
 
