@@ -8,5 +8,5 @@
     <File>en-US\about_WinSCP.Help.txt</File>
     <File>en-US\WinSCP-Help.xml</File>
   </Files>
-  <SourceModule name="WinSCP" path="C:\Users\us165614\Documents\GitHub\WinSCP\source\WinSCP\WinSCP.psd1" version="5.11.0.0" backup="5.11.0.0" refreshmode="0" deployed="131491996056891609" />
+  <SourceModule name="WinSCP" path="C:\Users\us165614\Documents\GitHub\WinSCP\source\WinSCP\WinSCP.psd1" version="5.11.2.0" backup="5.11.2.0" refreshmode="0" deployed="131533201079423993" />
 </HelpProject>
