@@ -1,13 +1,21 @@
-﻿# Sync-WinSCPPath
+---
+external help file: WinSCP-Help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/Sync-WinSCPPath
+schema: 2.0.0
+---
+
+# Sync-WinSCPPath
 
 ## SYNOPSIS
 Synchronizes directories.
 
 ## SYNTAX
 
-### Set 1
 ```
-Sync-WinSCPPath [-WinSCPSession] <Session> [-Mode] <SynchronizationMode> [[-LocalPath] <String>] [[-RemotePath] <String>] [[-Criteria] <SynchronizationCriteria>] [[-TransferOptions] <TransferOptions>] [-Remove] [-Mirror] [<CommonParameters>]
+Sync-WinSCPPath [-WinSCPSession] <Session> [-Mode] <SynchronizationMode> [[-LocalPath] <String>]
+ [[-RemotePath] <String>] [-Remove] [-Mirror] [[-Criteria] <SynchronizationCriteria>]
+ [[-TransferOptions] <TransferOptions>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -16,8 +24,7 @@ Synchronizes directories.
 ## EXAMPLES
 
 ### EXAMPLE 1
-
-```powershell
+```
 PS C:\> Sync-WinSCPPath -Mode Local
 
 
@@ -29,8 +36,7 @@ IsSuccess : True
 ```
 
 ### EXAMPLE 2
-
-```powershell
+```
 PS C:\> Sync-WinSCPPath -Mode Both -Criteria Time
 
 
@@ -43,138 +49,148 @@ IsSuccess : True
 
 ## PARAMETERS
 
-### WinSCPSession
+### -WinSCPSession
 It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.
 
 ```yaml
 Type: Session
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: true
+Required: True
 Position: 0
-Default Value: 
-Pipeline Input: True (ByValue)
+Default value: None
+Accept pipeline input: True (ByValue)
+Accept wildcard characters: False
 ```
 
-### Mode
-Synchronization mode. Possible values are SynchronizationMode.Local, SynchronizationMode.Remote and SynchronizationMode.Both.
+### -Mode
+Synchronization mode.
+Possible values are SynchronizationMode.Local, SynchronizationMode.Remote and SynchronizationMode.Both.
 
 ```yaml
 Type: SynchronizationMode
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: true
+Required: True
 Position: 1
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### LocalPath
+### -LocalPath
 Full path to local directory.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 2
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### RemotePath
+### -RemotePath
 Full path to remote directory.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 3
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Remove
-When set to true, deletes obsolete files. Cannot be used for SynchronizationMode.Both.
+### -Remove
+When set to true, deletes obsolete files.
+Cannot be used for SynchronizationMode.Both.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Mirror
-When set to true, synchronizes in mirror mode (synchronizes also older files). Cannot be used for SynchronizationMode.Both. Defaults to false.
+### -Mirror
+When set to true, synchronizes in mirror mode (synchronizes also older files).
+Cannot be used for SynchronizationMode.Both.
+Defaults to false.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Criteria
-Comparison criteria. Possible values are SynchronizationCriteria.None, SynchronizationCriteria.Time (default), SynchronizationCriteria.Size and SynchronizationCriteria.Either. For SynchronizationMode.Both SynchronizationCriteria.Time can be used only.
+### -Criteria
+Comparison criteria.
+Possible values are SynchronizationCriteria.None, SynchronizationCriteria.Time (default), SynchronizationCriteria.Size and SynchronizationCriteria.Either.
+For SynchronizationMode.Both SynchronizationCriteria.Time can be used only.
 
 ```yaml
 Type: SynchronizationCriteria
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 4
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### TransferOptions
-Transfer options. Defaults to null, what is equivalent to New-WinSCPTransferOption.
+### -TransferOptions
+Transfer options.
+Defaults to null, what is equivalent to New-WinSCPTransferOption.
 
 ```yaml
 Type: TransferOptions
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 5
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### \<CommonParameters\>
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### WinSCP.Session
 
-
 ## OUTPUTS
 
 ### WinSCP.SynchronizationResult
-
 
 ## NOTES
 
 ## RELATED LINKS
 
-[Online version:](https://github.com/dotps1/WinSCP/wiki/Sync-WinSCPPath)
-
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_synchronizedirectories)
 
-
-*Generated by: PowerShell HelpWriter 2017 v2.1.36*

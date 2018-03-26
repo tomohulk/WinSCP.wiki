@@ -1,13 +1,20 @@
-﻿# New-WinSCPItem
+---
+external help file: WinSCP-Help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPItem
+schema: 2.0.0
+---
+
+# New-WinSCPItem
 
 ## SYNOPSIS
 Creates a new item on a remote host.
 
 ## SYNTAX
 
-### Set 1
 ```
-New-WinSCPItem [[-Path] <String[]>] -WinSCPSession <Session> [-Name <String>] [-ItemType <String>] [-Value <String>] [-Force] [-TransferOptions <TransferOptions>] [<CommonParameters>]
+New-WinSCPItem -WinSCPSession <Session> [[-Path] <String[]>] [-Name <String>] [-ItemType <String>]
+ [-Value <String>] [-Force] [-TransferOptions <TransferOptions>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -16,8 +23,7 @@ Creates a new item on a remote host.
 ## EXAMPLES
 
 ### EXAMPLE 1
-
-```powershell
+```
 PS C:\> New-WinSCPItem -Path NewWinSCPItem.txt
 
 
@@ -29,8 +35,7 @@ Mode                  LastWriteTime     Length Name
 ```
 
 ### EXAMPLE 2
-
-```powershell
+```
 PS C:\> $sessionOption = New-WinSCPSessionOption -HostName $env:COMPUTERNAME -Protocol Ftp
 PS C:\> New-WinSCPSession -SessionOption $sessionOption
 
@@ -55,106 +60,147 @@ PS C:\> Remove-WinSCPSession
 
 ## PARAMETERS
 
-### WinSCPSession
+### -WinSCPSession
 It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.
 
 ```yaml
 Type: Session
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: true
-Position: named
-Default Value: 
-Pipeline Input: True (ByPropertyName)
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
 ```
 
-### Path
-The full path to the new item.  If the Name parameter is used, it will be appened to this value.
+### -Path
+The full path to the new item. 
+If the Name parameter is used, it will be appened to this value.
 
 ```yaml
 Type: String[]
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 0
-Default Value: 
-Pipeline Input: True (ByPropertyName, ByValue)
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
 ```
 
-### Name
-The name of the new item.  If this parameter is not used, the item will be named the last segment in the Path parameter value.
+### -Name
+The name of the new item. 
+If this parameter is not used, the item will be named the last segment in the Path parameter value.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: True (ByPropertyName)
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
 ```
 
-### ItemType
+### -ItemType
 The type of item to create, file or directory.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: File
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: File
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Value
+### -Value
 An initial value to put in the item.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Force
+### -Force
 Overwrite the item if it already exists.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### TransferOptions
+### -TransferOptions
 Defines options for file transfers.
 
 ```yaml
 Type: TransferOptions
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### \<CommonParameters\>
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
@@ -162,17 +208,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 System.String[]
 System.String
 
-
 ## OUTPUTS
 
 ### WinSCP.RemoteFileInfo
 
-
 ## NOTES
 
 ## RELATED LINKS
-
-[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPItem)
-
-
-*Generated by: PowerShell HelpWriter 2017 v2.1.36*

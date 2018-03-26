@@ -1,23 +1,35 @@
-﻿# New-WinSCPSessionOption
+---
+external help file: WinSCP-Help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPSessionOption
+schema: 2.0.0
+---
+
+# New-WinSCPSessionOption
 
 ## SYNOPSIS
-Defines information to allow an automatic connection and authentication of the session. Is used with the Session.Open and Session.ScanFingerprint methods.
+Defines information to allow an automatic connection and authentication of the session.
+Is used with the Session.Open and Session.ScanFingerprint methods.
 
 ## SYNTAX
 
-### Set 1
 ```
-New-WinSCPSessionOption [[-Credential] <PSCredential>] [[-FtpMode] <FtpMode>] [[-FtpSecure] <FtpSecure>] [-HostName] <String> [[-PortNumber] <Int32>] [[-PrivateKeyPassphrase] <SecureString>] [[-Protocol] <Protocol>] [[-SshHostKeyFingerprint] <String[]>] [[-SshPrivateKeyPath] <String>] [[-TlsClientCertificatePath] <String>] [[-TlsHostCertificateFingerprint] <String>] [[-Timeout] <TimeSpan>] [[-WebdavRoot] <String>] [[-RawSetting] <Hashtable>] [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecurityAndAcceptAnyTlsHostCertificate] [-WebdavSecure] [<CommonParameters>]
+New-WinSCPSessionOption [[-Credential] <PSCredential>] [[-FtpMode] <FtpMode>] [[-FtpSecure] <FtpSecure>]
+ [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecurityAndAcceptAnyTlsHostCertificate] [-HostName] <String>
+ [[-PortNumber] <Int32>] [[-PrivateKeyPassphrase] <SecureString>] [[-Protocol] <Protocol>]
+ [[-SshHostKeyFingerprint] <String[]>] [[-SshPrivateKeyPath] <String>] [[-TlsClientCertificatePath] <String>]
+ [[-TlsHostCertificateFingerprint] <String>] [[-Timeout] <TimeSpan>] [-WebdavSecure] [[-WebdavRoot] <String>]
+ [[-RawSetting] <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Defines information to allow an automatic connection and authentication of the session. Is used with the New-WinSCPSession and Get-WinSCPSshHostKeyFingerprint methods.
+Defines information to allow an automatic connection and authentication of the session.
+Is used with the New-WinSCPSession and Get-WinSCPSshHostKeyFingerprint methods.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
-
-```powershell
+```
 PS C:\> New-WinSCPSessionOption -HostName ftp.dotps1.github.io
 
 
@@ -46,8 +58,7 @@ TlsClientCertificatePath                     :
 ```
 
 ### EXAMPLE 2
-
-```powershell
+```
 PS C:\> New-WinSCPSessionOption -HostName ftp.dotps1.github.io -Protocol Sftp -SshHostKeyFingerPrint "ssh-dss 2048 01:aa:23:bb:45:cc:67:dd:89:ee:01:ff:23:aa:45:bb" -Credential (Get-Credential)
 
 
@@ -77,264 +88,319 @@ TlsClientCertificatePath                     :
 
 ## PARAMETERS
 
-### Credential
+### -Credential
 Represents a set of security credentials, such as a user name and a password.
 
 ```yaml
 Type: PSCredential
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 0
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### FtpMode
+### -FtpMode
 Possible values are FtpMode.Passive (default) and FtpMode.Active.
 
 ```yaml
 Type: FtpMode
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 1
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### FtpSecure
+### -FtpSecure
 Possible values are FtpSecure.None (default), FtpSecure.Implicit and FtpSecure.Explicit.
 
 ```yaml
 Type: FtpSecure
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 2
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### GiveUpSecurityAndAcceptAnySshHostKey
-Give up security and accept any SSH host key. To be used in exceptional situations only, when security is not required. When set, log files will include warning about insecure connection. To maintain security, use SshHostKeyFingerprint.
+### -GiveUpSecurityAndAcceptAnySshHostKey
+Give up security and accept any SSH host key.
+To be used in exceptional situations only, when security is not required.
+When set, log files will include warning about insecure connection.
+To maintain security, use SshHostKeyFingerprint.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### GiveUpSecurityAndAcceptAnyTlsHostCertificate
-Give up security and accept any FTPS/WebDAVS server TLS/SSL certificate. To be used in exceptional situations only, when security is not required. When set, log files will include warning about insecure connection. To maintain security, use TlsHostCertificateFingerprint.
+### -GiveUpSecurityAndAcceptAnyTlsHostCertificate
+Give up security and accept any FTPS/WebDAVS server TLS/SSL certificate.
+To be used in exceptional situations only, when security is not required.
+When set, log files will include warning about insecure connection.
+To maintain security, use TlsHostCertificateFingerprint.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### HostName
-Name of the host to connect to. Mandatory property.
+### -HostName
+Name of the host to connect to.
+Mandatory property.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: true
+Required: True
 Position: 3
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### PortNumber
-Port number to connect to. Keep default 0 to use the default port for the protocol.
+### -PortNumber
+Port number to connect to.
+Keep default 0 to use the default port for the protocol.
 
 ```yaml
 Type: Int32
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 4
-Default Value: 0
-Pipeline Input: false
+Default value: 0
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### PrivateKeyPassphrase
+### -PrivateKeyPassphrase
 Passphrase for encrypted private keys and client certificates.
 
 ```yaml
 Type: SecureString
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 5
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Protocol
-Protocol to use for the session. Possible values are Protocol.Sftp (default), Protocol.Scp, Protocol.Ftp and Protocol.Webdav.
+### -Protocol
+Protocol to use for the session.
+Possible values are Protocol.Sftp (default), Protocol.Scp, Protocol.Ftp and Protocol.Webdav.
 
 ```yaml
 Type: Protocol
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 6
-Default Value: Sftp
-Pipeline Input: false
+Default value: Sftp
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### SshHostKeyFingerprint
-Fingerprint of SSH server host key (or several alternative fingerprints separated by semicolon). It makes WinSCP automatically accept host key with the fingerprint. Mandatory for SFTP/SCP protocol.
+### -SshHostKeyFingerprint
+Fingerprint of SSH server host key (or several alternative fingerprints separated by semicolon).
+It makes WinSCP automatically accept host key with the fingerprint.
+Mandatory for SFTP/SCP protocol.
 
 ```yaml
 Type: String[]
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 7
-Default Value: 
-Pipeline Input: True (ByPropertyName)
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
 ```
 
-### SshPrivateKeyPath
+### -SshPrivateKeyPath
 Full path to SSH private key file.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 8
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### TlsClientCertificatePath
+### -TlsClientCertificatePath
 Full path to TLS/SSL client certificate.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 9
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### TlsHostCertificateFingerprint
+### -TlsHostCertificateFingerprint
 Fingerprint of FTPS/WebDAVS server TLS/SSL certificate to be automatically accepted (useful for certificates signed by untrusted authority).
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 10
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Timeout
-Server response timeout. Defaults to 15 seconds.
+### -Timeout
+Server response timeout.
+Defaults to 15 seconds.
 
 ```yaml
 Type: TimeSpan
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 11
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### WebdavSecure
+### -WebdavSecure
 Use WebDAVS (WebDAV over TLS/SSL), instead of WebDAV.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### WebdavRoot
+### -WebdavRoot
 WebDAV root path.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 12
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### RawSetting
+### -RawSetting
 Allows configuring any site settings using raw format as in an INI file.
 
 ```yaml
 Type: Hashtable
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 13
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### \<CommonParameters\>
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### System.String[]
 
-
 ## OUTPUTS
 
 ### WinSCP.SessionOptions
-
 
 ## NOTES
 
 ## RELATED LINKS
 
-[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPSessionOption)
-
 [WinSCP reference:](https://winscp.net/eng/docs/library_sessionoptions)
 
-
-*Generated by: PowerShell HelpWriter 2017 v2.1.36*

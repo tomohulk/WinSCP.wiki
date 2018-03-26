@@ -1,13 +1,20 @@
-﻿# Get-WinSCPChildItem
+---
+external help file: WinSCP-Help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/Get-WinSCPChildItem
+schema: 2.0.0
+---
+
+# Get-WinSCPChildItem
 
 ## SYNOPSIS
 Gets the items and child items in one or more specified locations.
 
 ## SYNTAX
 
-### Set 1
 ```
-Get-WinSCPChildItem [[-Path] <String[]>] -WinSCPSession <Session> [-Filter <String>] [-Recurse] [-Depth <Int32>] [-Name] [-Directory] [-File] [<CommonParameters>]
+Get-WinSCPChildItem -WinSCPSession <Session> [[-Path] <String[]>] [-Filter <String>] [-Recurse]
+ [-Depth <Int32>] [-Name] [-Directory] [-File] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -16,8 +23,7 @@ Gets the items and child items in one or more specified locations.
 ## EXAMPLES
 
 ### EXAMPLE 1
-
-```powershell
+```
 PS C:\> Get-WinSCPChildItem
 
 
@@ -32,8 +38,7 @@ Mode                  LastWriteTime     Length Name
 ```
 
 ### EXAMPLE 2
-
-```powershell
+```
 PS C:\> $sessionOption = New-WinSCPSessionOption -HostName $env:COMPUTERNAME -Protocol Ftp
 PS C:\> New-WinSCPSession -SessionOption $sessionOption
 
@@ -59,143 +64,145 @@ PS C:\> Remove-WinSCPSession
 
 ## PARAMETERS
 
-### WinSCPSession
+### -WinSCPSession
 It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.
 
 ```yaml
 Type: Session
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: true
-Position: named
-Default Value: 
-Pipeline Input: True (ByPropertyName)
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
 ```
 
-### Path
+### -Path
 Full path to root remote directory to start enumeration in.
 
 ```yaml
 Type: String[]
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 0
-Default Value: 
-Pipeline Input: True (ByPropertyName, ByValue)
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
 ```
 
-### Filter
-Windows wildcard to filter files.  To select all files, use null.
+### -Filter
+Windows wildcard to filter files. 
+To select all files, use null.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: null
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: Null
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Recurse
+### -Recurse
 Recurse into subdirectories.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Depth
+### -Depth
 The amount of directories to recurse.
 
 ```yaml
 Type: Int32
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Name
+### -Name
 Gets only the names of the items in the locations.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Directory
+### -Directory
 Select directory objects only.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### File
+### -File
 Select file objects only.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### \<CommonParameters\>
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### WinSCP.Session
 System.String[]
 
-
 ## OUTPUTS
 
 ### System.Array
 
-
 ## NOTES
-
-### Using Directory and File switches together.
 If both -Directory and -File switches are used, return nothing.
 This mimics the functionality of Get-ChildItem.
 
 ## RELATED LINKS
 
-[Online version:](https://github.com/dotps1/WinSCP/wiki/Get-WinSCPChildItem)
-
 [WinSCP reference:](https://winscp.net/eng/docs/library_session_enumerateremotefiles)
 
-
-*Generated by: PowerShell HelpWriter 2017 v2.1.36*

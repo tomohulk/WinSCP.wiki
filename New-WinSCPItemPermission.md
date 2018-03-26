@@ -1,23 +1,30 @@
-﻿# New-WinSCPItemPermission
+---
+external help file: WinSCP-Help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPItemPermission
+schema: 2.0.0
+---
+
+# New-WinSCPItemPermission
 
 ## SYNOPSIS
-Represents \*nix-style remote file permissions.
+Represents *nix-style remote file permissions.
 
 ## SYNTAX
 
-### Set 1
 ```
-New-WinSCPItemPermission [[-Numeric] <Int32>] [[-Octal] <String>] [[-Text] <String>] [-GroupExecute] [-GroupRead] [-GroupWrite] [-OtherExecute] [-OtherRead] [-OtherWrite] [-SetGid] [-SetUid] [-Sticky] [-UserExecute] [-UserRead] [-UserWrite] [<CommonParameters>]
+New-WinSCPItemPermission [-GroupExecute] [-GroupRead] [-GroupWrite] [[-Numeric] <Int32>] [[-Octal] <String>]
+ [-OtherExecute] [-OtherRead] [-OtherWrite] [-SetGid] [-SetUid] [-Sticky] [[-Text] <String>] [-UserExecute]
+ [-UserRead] [-UserWrite] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Represents \*nix-style remote file permissions.
+Represents *nix-style remote file permissions.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
-
-```powershell
+```
 PS C:\> New-WinSCPItemPermission
 
 
@@ -39,8 +46,7 @@ SetUid       : False
 ```
 
 ### EXAMPLE 2
-
-```powershell
+```
 PS C:\> New-WinSCPItemPermission -OtherExecute -GroupExecute
 
 
@@ -63,236 +69,279 @@ SetUid       : False
 
 ## PARAMETERS
 
-### GroupExecute
+### -GroupExecute
 Execute permission for group.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### GroupRead
+### -GroupRead
 Read permission for group.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### GroupWrite
+### -GroupWrite
 Write permission for group.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Numeric
+### -Numeric
 Permissions as a number.
 
 ```yaml
 Type: Int32
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 0
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Octal
-Permissions in octal format, e.g. "644". Octal format has 3 or 4 (when any special permissions are set) digits.
+### -Octal
+Permissions in octal format, e.g.
+"644".
+Octal format has 3 or 4 (when any special permissions are set) digits.
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 1
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### OtherExecute
+### -OtherExecute
 Execute permission for others.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### OtherRead
+### -OtherRead
 Read permission for others.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### OtherWrite
+### -OtherWrite
 Write permission for others.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### SetGid
+### -SetGid
 Grants the user, who executes the file, permissions of file group.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### SetUid
+### -SetUid
 Grants the user, who executes the file, permissions of file owner.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Sticky
+### -Sticky
 Sticky bit.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### Text
+### -Text
 Permissions as a text in format "rwxrwxrwx".
 
 ```yaml
 Type: String
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
+Required: False
 Position: 2
-Default Value: 
-Pipeline Input: false
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### UserExecute
+### -UserExecute
 Execute permission for owner.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### UserRead
+### -UserRead
 Read permission for owner.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### UserWrite
+### -UserWrite
 Write permission for owner.
 
 ```yaml
 Type: SwitchParameter
-Parameter Sets: Set 1
-Aliases: 
+Parameter Sets: (All)
+Aliases:
 
-Required: false
-Position: named
-Default Value: 
-Pipeline Input: false
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
 ```
 
-### \<CommonParameters\>
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### None
 
-
 ## OUTPUTS
 
 ### WinSCP.FilePermissions
-
 
 ## NOTES
 
 ## RELATED LINKS
 
-[Online version:](https://github.com/dotps1/WinSCP/wiki/New-WinSCPItemPermission)
-
 [WinSCP reference:](https://winscp.net/eng/docs/library_filepermissions)
 
-
-*Generated by: PowerShell HelpWriter 2017 v2.1.36*
