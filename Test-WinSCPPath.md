@@ -1,10 +1,3 @@
----
-external help file: WinSCP-Help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Test-WinSCPPath
-schema: 2.0.0
----
-
 # Test-WinSCPPath
 
 ## SYNOPSIS
@@ -66,7 +59,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 ## INPUTS
 
 ### WinSCP.Session
-System.String[]
+System.String\[\]
 
 ## OUTPUTS
 

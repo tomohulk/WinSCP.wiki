@@ -1,10 +1,3 @@
----
-external help file: WinSCP-Help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Invoke-WinSCPCommand
-schema: 2.0.0
----
-
 # Invoke-WinSCPCommand
 
 ## SYNOPSIS
@@ -22,7 +15,7 @@ Executes command on the remote server.
 ## EXAMPLES
 
 ### Example 1
-```powershell
+```
 PS C:\> {{ Add example code here }}
 ```
 
@@ -67,7 +60,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 ## INPUTS
 
 ### WinSCP.Session
-System.String[]
+System.String\[\]
 
 ## OUTPUTS
 

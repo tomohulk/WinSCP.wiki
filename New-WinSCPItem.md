@@ -1,10 +1,3 @@
----
-external help file: WinSCP-Help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPItem
-schema: 2.0.0
----
-
 # New-WinSCPItem
 
 ## SYNOPSIS
@@ -147,7 +140,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -177,7 +170,7 @@ Aliases: cf
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -193,7 +186,7 @@ Aliases: wi
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -205,8 +198,7 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 ## INPUTS
 
 ### WinSCP.Session
-System.String[]
-System.String
+System.String\[\] System.String
 
 ## OUTPUTS
 

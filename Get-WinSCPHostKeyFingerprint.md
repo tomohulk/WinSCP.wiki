@@ -1,11 +1,4 @@
----
-external help file: WinSCP-Help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Get-WinSCPSshServerPublicKeyFingerprint
-schema: 2.0.0
----
-
-# Get-WinSCPSshHostKeyFingerprint
+# Get-WinSCPHostKeyFingerprint
 
 ## SYNOPSIS
 Scans a fingerprint of SSH server public key (host key) or FTPS/WebDAVS TLS certificate.
@@ -13,7 +6,7 @@ Scans a fingerprint of SSH server public key (host key) or FTPS/WebDAVS TLS cert
 ## SYNTAX
 
 ```
-Get-WinSCPSshHostKeyFingerprint [-SessionOption] <SessionOptions[]> [<CommonParameters>]
+Get-WinSCPHostKeyFingerprint -SessionOption <SessionOptions[]> [-Algorithm <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -24,15 +17,24 @@ Scans a fingerprint of SSH server public key (host key) or FTPS/WebDAVS TLS cert
 ### EXAMPLE 1
 ```
 PS C:\> $sessionOption = New-WinSCPSessionOption -HostName ftp.dotps1.github.io
-PS C:\> Get-WinSCPSshHostKeyFingerprint -SessionOption $sessionOption
-ssh-dss 2048 01:aa:23:bb:45:cc:67:dd:89:ee:01:ff:23:aa:45:bb
+PS C:\> $sshHostKeyFingerprint = Get-WinSCPHostKeyFingerprint -SessionOption $sessionOption
+PS C:\> $sessionOption.SshHostKeyFingerprint = $sshHostKeyFingerprint
+PS C:\> New-WinSCPSession -SessionOption $sessionOption
+
+
+Opened       Timeout HostName
+------       ------- --------
+True        00:01:00 ftp.dotps1.github.io
+
+
+PS C:\> Remove-WinSCPSession
 ```
 
 ### EXAMPLE 2
 ```
-PS C:\> $sessionOption = New-WinSCPSessionOption -HostName ftp.dotps1.github.io
-PS C:\> $sshHostKeyFingerprint = Get-WinSCPSshHostKeyFingerprint -SessionOption $sessionOption
-PS C:\> $sessionOption.SshHostKeyFingerprint = $sshHostKeyFingerprint
+PS C:\> $sessionOption = New-WinSCPSessionOption -HostName ftp.dotps1.github.io -FtpSecure Implicit -Port 990 -Protocol Ftp -TlsClientCertificatePath C:\ftp.dotps1.github.io.crt
+PS C:\> $tlsHostCertificateFingerprint = Get-WinSCPHostFingerprint -SessionOptions $sessionOption -Algorithm MD5
+PS C:\> $sessionOption.TlsHostCertificateFingerprint = $tlsHostCertificateFingerprint
 PS C:\> New-WinSCPSession -SessionOption $sessionOption
 
 
@@ -59,9 +61,28 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -Algorithm
+Fingerprint algorithm to use.
+Supported algorithms are SHA-256 (recommended with SFTP and SCP protocols) and MD5 (the only supported option with FTPS and WebDAVS.
+With SFTP and SCP protocols, it should be used only for backward compatibility with previous versions).
+This parameter is present since version 5.13 only.
+Older versions lack the parameter and use MD5 algorithm.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: SHA-256
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 

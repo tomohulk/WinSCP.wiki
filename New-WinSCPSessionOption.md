@@ -1,10 +1,3 @@
----
-external help file: WinSCP-Help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPSessionOption
-schema: 2.0.0
----
-
 # New-WinSCPSessionOption
 
 ## SYNOPSIS
@@ -146,7 +139,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -164,7 +157,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -176,7 +169,7 @@ Mandatory property.
 ```yaml
 Type: String
 Parameter Sets: (All)
-Aliases:
+Aliases: ComputerName
 
 Required: True
 Position: 3
@@ -320,7 +313,7 @@ Aliases:
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -365,7 +358,7 @@ Aliases: cf
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -381,7 +374,7 @@ Aliases: wi
 
 Required: False
 Position: Named
-Default value: None
+Default value: False
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

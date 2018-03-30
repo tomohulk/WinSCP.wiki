@@ -1,10 +1,3 @@
----
-external help file: WinSCP-Help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Get-WinSCPSession
-schema: 2.0.0
----
-
 # Get-WinSCPSession
 
 ## SYNOPSIS
