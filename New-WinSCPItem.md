@@ -1,7 +1,7 @@
 # New-WinSCPItem
 
 ## SYNOPSIS
-Creates a new item on a remote host.
+Creates a new item on a remote system.
 
 ## SYNTAX
 
@@ -11,7 +11,7 @@ New-WinSCPItem -WinSCPSession <Session> [[-Path] <String[]>] [-Name <String>] [-
 ```
 
 ## DESCRIPTION
-Creates a new item on a remote host.
+Creates a new item on a remote system.
 
 ## EXAMPLES
 
@@ -69,7 +69,7 @@ Accept wildcard characters: False
 ```
 
 ### -Path
-The full path to the new item. 
+The full path to the new item.
 If the Name parameter is used, it will be appened to this value.
 
 ```yaml
@@ -85,7 +85,7 @@ Accept wildcard characters: False
 ```
 
 ### -Name
-The name of the new item. 
+The name of the new item.
 If this parameter is not used, the item will be named the last segment in the Path parameter value.
 
 ```yaml

@@ -2,7 +2,6 @@
 
 ## SYNOPSIS
 Defines information to allow an automatic connection and authentication of the session.
-Is used with the Session.Open and Session.ScanFingerprint methods.
 
 ## SYNTAX
 

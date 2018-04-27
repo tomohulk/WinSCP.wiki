@@ -1,7 +1,7 @@
 # Start-WinSCPConsole
 
 ## SYNOPSIS
-Starts an ineratice WinSCP Console.
+Starts an iteractive WinSCP Console.
 
 ## SYNTAX
 
@@ -10,7 +10,7 @@ Start-WinSCPConsole [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Starts an ineratice WinSCP Console.
+Starts an iteractive WinSCP Console.
 
 ## EXAMPLES
 

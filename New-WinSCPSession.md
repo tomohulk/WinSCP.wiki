@@ -41,7 +41,7 @@ True        00:01:00 ftp.dotps1.github.io
 ## PARAMETERS
 
 ### -SessionOption
-Defines information to allow an automatic connection and authentication of the session. 
+Defines information to allow an automatic connection and authentication of the session.
 Returned from the New-WinSCPSessionOption command.
 
 ```yaml

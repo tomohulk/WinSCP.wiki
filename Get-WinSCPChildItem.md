@@ -1,7 +1,7 @@
 # Get-WinSCPChildItem
 
 ## SYNOPSIS
-Gets the items and child items in one or more specified locations.
+Recursively enumerates remote files.
 
 ## SYNTAX
 
@@ -11,7 +11,7 @@ Get-WinSCPChildItem -WinSCPSession <Session> [[-Path] <String[]>] [-Filter <Stri
 ```
 
 ## DESCRIPTION
-Gets the items and child items in one or more specified locations.
+Recursively enumerates remote files.
 
 ## EXAMPLES
 
@@ -88,7 +88,7 @@ Accept wildcard characters: False
 ```
 
 ### -Filter
-Windows wildcard to filter files. 
+Windows wildcard to filter files.
 To select all files, use null.
 
 ```yaml
