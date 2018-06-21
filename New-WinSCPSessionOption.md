@@ -2,14 +2,13 @@
 
 ## SYNOPSIS
 Defines information to allow an automatic connection and authentication of the session.
-Is used with the Session.Open and Session.ScanFingerprint methods.
 
 ## SYNTAX
 
 ```
 New-WinSCPSessionOption [[-Credential] <PSCredential>] [[-FtpMode] <FtpMode>] [[-FtpSecure] <FtpSecure>]
  [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecurityAndAcceptAnyTlsHostCertificate] [-HostName] <String>
- [[-PortNumber] <Int32>] [[-PrivateKeyPassphrase] <SecureString>] [[-Protocol] <Protocol>]
+ [[-PortNumber] <Int32>] [[-Protocol] <Protocol>] [-SecurePrivateKeyPassphrase <SecureString>]
  [[-SshHostKeyFingerprint] <String[]>] [[-SshPrivateKeyPath] <String>] [[-TlsClientCertificatePath] <String>]
  [[-TlsHostCertificateFingerprint] <String>] [[-Timeout] <TimeSpan>] [-WebdavSecure] [[-WebdavRoot] <String>]
  [[-RawSetting] <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -194,21 +193,6 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
-### -PrivateKeyPassphrase
-Passphrase for encrypted private keys and client certificates.
-
-```yaml
-Type: SecureString
-Parameter Sets: (All)
-Aliases:
-
-Required: False
-Position: 5
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
-```
-
 ### -Protocol
 Protocol to use for the session.
 Possible values are Protocol.Sftp (default), Protocol.Scp, Protocol.Ftp and Protocol.Webdav.
@@ -375,6 +359,21 @@ Aliases: wi
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -SecurePrivateKeyPassphrase
+{{Fill SecurePrivateKeyPassphrase Description}}
+
+```yaml
+Type: SecureString
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

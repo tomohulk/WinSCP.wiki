@@ -1,7 +1,7 @@
 # Rename-WinSCPItem
 
 ## SYNOPSIS
-Renames a remote item.
+Moves remote file to another remote directory and/or renames remote file.
 
 ## SYNTAX
 
@@ -11,7 +11,7 @@ Rename-WinSCPItem [-WinSCPSession] <Session> [-Path] <String> [-NewName] <String
 ```
 
 ## DESCRIPTION
-Renames a remote file or folder.
+Moves remote file to another remote directory and/or renames remote file.
 
 ## EXAMPLES
 

@@ -1,7 +1,7 @@
 # Get-WinSCPItem
 
 ## SYNOPSIS
-Gets the item at the specified location.
+Recursively enumerates remote files.
 
 ## SYNTAX
 
@@ -10,7 +10,7 @@ Get-WinSCPItem -WinSCPSession <Session> [-Path] <String[]> [-Filter <String>] [<
 ```
 
 ## DESCRIPTION
-Gets the item at the specified location.
+Recursively enumerates remote files.
 
 ## EXAMPLES
 
