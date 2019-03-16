@@ -6,7 +6,7 @@ Scans a fingerprint of SSH server public key (host key) or FTPS/WebDAVS TLS cert
 ## SYNTAX
 
 ```
-Get-WinSCPHostKeyFingerprint -SessionOption <SessionOptions[]> [-Algorithm <String>] [<CommonParameters>]
+Get-WinSCPHostKeyFingerprint -SessionOption <SessionOptions[]> -Algorithm <String> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -79,7 +79,7 @@ Type: String
 Parameter Sets: (All)
 Aliases:
 
-Required: False
+Required: True
 Position: Named
 Default value: SHA-256
 Accept pipeline input: False
@@ -87,17 +87,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### WinSCP.SessionOptions[]
-
 ## OUTPUTS
 
 ### System.String
-
 ## NOTES
 
 ## RELATED LINKS
