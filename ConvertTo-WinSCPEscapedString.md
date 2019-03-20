@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/ConvertTo-WinSCPEscapedString
-schema: 2.0.0
----
-
 # ConvertTo-WinSCPEscapedString
 
 ## SYNOPSIS
@@ -75,9 +68,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### System.String[]
+
 ## OUTPUTS
 
 ### System.String
+
 ## NOTES
 
 ## RELATED LINKS

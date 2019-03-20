@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Receive-WinSCPItem
-schema: 2.0.0
----
-
 # Receive-WinSCPItem
 
 ## SYNOPSIS
@@ -147,6 +140,7 @@ System.String\[\]
 ## OUTPUTS
 
 ### WinSCP.TransferOperationResult
+
 ## NOTES
 
 ## RELATED LINKS

@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Rename-WinSCPItem
-schema: 2.0.0
----
-
 # Rename-WinSCPItem
 
 ## SYNOPSIS
@@ -116,9 +109,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### WinSCP.Session
+
 ## OUTPUTS
 
 ### System.Void
+
 ## NOTES
 
 ## RELATED LINKS

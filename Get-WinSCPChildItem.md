@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Get-WinSCPChildItem
-schema: 2.0.0
----
-
 # Get-WinSCPChildItem
 
 ## SYNOPSIS
@@ -196,6 +189,7 @@ System.String\[\]
 ## OUTPUTS
 
 ### System.Array
+
 ## NOTES
 If both -Directory and -File switches are used, return nothing.
 This mimics the functionality of Get-ChildItem.

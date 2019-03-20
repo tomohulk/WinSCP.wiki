@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPSessionOption
-schema: 2.0.0
----
-
 # New-WinSCPSessionOption
 
 ## SYNOPSIS
@@ -394,9 +387,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### System.String[]
+
 ## OUTPUTS
 
 ### WinSCP.SessionOptions
+
 ## NOTES
 
 ## RELATED LINKS

@@ -149,6 +149,7 @@ System.String\[\]
 ## OUTPUTS
 
 ### WinSCP.TransferOperationResult
+
 ## NOTES
 
 ## RELATED LINKS

@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Move-WinSCPItem
-schema: 2.0.0
----
-
 # Move-WinSCPItem
 
 ## SYNOPSIS
@@ -170,6 +163,7 @@ System.String\[\]
 ## OUTPUTS
 
 ### System.Void
+
 ## NOTES
 The name must be included or the target page has to end with a slash.
 

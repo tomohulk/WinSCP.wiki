@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/Invoke-WinSCPCommand
-schema: 2.0.0
----
-
 # Invoke-WinSCPCommand
 
 ## SYNOPSIS
@@ -71,6 +64,7 @@ System.String\[\]
 ## OUTPUTS
 
 ### WinSCP.CommandExecutionResult
+
 ## NOTES
 
 ## RELATED LINKS

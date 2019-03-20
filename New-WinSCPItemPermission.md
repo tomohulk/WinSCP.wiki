@@ -1,10 +1,3 @@
----
-external help file: WinSCP-help.xml
-Module Name: WinSCP
-online version: https://github.com/dotps1/WinSCP/wiki/New-WinSCPItemPermission
-schema: 2.0.0
----
-
 # New-WinSCPItemPermission
 
 ## SYNOPSIS
@@ -333,9 +326,11 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### None
+
 ## OUTPUTS
 
 ### WinSCP.FilePermissions
+
 ## NOTES
 
 ## RELATED LINKS
