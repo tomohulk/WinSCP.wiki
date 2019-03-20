@@ -1,3 +1,10 @@
+---
+external help file: WinSCP-help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/Copy-WinSCPItem
+schema: 2.0.0
+---
+
 # Copy-WinSCPItem
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@
 ## SYNTAX
 
 ```
-Copy-WinSCPItem -WinSCPSession <Session> [-Path] <String[]> [-Destination <String>] [-Force] [-PassThru]
+Copy-WinSCPItem -WinSCPSession <Session> [-Path] <String[]> [[-Destination] <String>] [-Force] [-PassThru]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
@@ -48,7 +55,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 1
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

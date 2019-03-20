@@ -1,3 +1,10 @@
+---
+external help file: WinSCP-help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/Get-WinSCPSession
+schema: 2.0.0
+---
+
 # Get-WinSCPSession
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Gets a WinSCP.Session object.
 ## SYNTAX
 
 ```
-Get-WinSCPSession [[-WinSCPSession] <Session>] [<CommonParameters>]
+Get-WinSCPSession [-WinSCPSession <Session>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -34,7 +41,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False

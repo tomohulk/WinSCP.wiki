@@ -1,3 +1,10 @@
+---
+external help file: WinSCP-help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/ConvertTo-WinSCPEscapedString
+schema: 2.0.0
+---
+
 # ConvertTo-WinSCPEscapedString
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Converts special characters in file path to make it unambiguous file mask/wildca
 ## SYNTAX
 
 ```
-ConvertTo-WinSCPEscapedString [-FileMask] <String[]> [<CommonParameters>]
+ConvertTo-WinSCPEscapedString -FileMask <String[]> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -56,7 +63,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: True
-Position: 0
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False

@@ -1,3 +1,10 @@
+---
+external help file: WinSCP-help.xml
+Module Name: WinSCP
+online version: https://github.com/dotps1/WinSCP/wiki/Remove-WinSCPItem
+schema: 2.0.0
+---
+
 # Remove-WinSCPItem
 
 ## SYNOPSIS
@@ -6,7 +13,7 @@ Removes one or more remote files.
 ## SYNTAX
 
 ```
-Remove-WinSCPItem [-WinSCPSession] <Session> [-Path] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
+Remove-WinSCPItem -WinSCPSession <Session> [-Path] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -20,36 +27,6 @@ PS C:\> Remove-WinSCPItem -Path NewWinSCPItem.txt
 ```
 
 ## PARAMETERS
-
-### -WinSCPSession
-It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.
-
-```yaml
-Type: Session
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 0
-Default value: None
-Accept pipeline input: True (ByValue)
-Accept wildcard characters: False
-```
-
-### -Path
-Full path to remote directory followed by slash and wildcard to select files or subdirectories to remove.
-
-```yaml
-Type: String[]
-Parameter Sets: (All)
-Aliases:
-
-Required: True
-Position: 1
-Default value: None
-Accept pipeline input: True (ByPropertyName)
-Accept wildcard characters: False
-```
 
 ### -Confirm
 Prompts you for confirmation before running the cmdlet.
@@ -66,6 +43,21 @@ Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
+### -Path
+Full path to remote directory followed by slash and wildcard to select files or subdirectories to remove.
+
+```yaml
+Type: String[]
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 0
+Default value: None
+Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
 ### -WhatIf
 Shows what would happen if the cmdlet runs.
 The cmdlet is not run.
@@ -79,6 +71,21 @@ Required: False
 Position: Named
 Default value: False
 Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WinSCPSession
+It represents a session and provides methods for manipulating remote files over SFTP, SCP or FTP session.
+
+```yaml
+Type: Session
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
 ```
 
