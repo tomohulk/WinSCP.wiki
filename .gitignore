@@ -1,0 +1,6 @@
+# Local Repository Files To Ignore:
+winscp.ini
+.DS_Store
+
+# VSCode files to ignore:
+.vscode
