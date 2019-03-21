@@ -145,5 +145,5 @@ System.String\[\]
 
 ## RELATED LINKS
 
-[WinSCP reference:](https://winscp.net/eng/docs/library_session_getfiles)
+[WinSCP reference](https://winscp.net/eng/docs/library_session_getfiles)
 

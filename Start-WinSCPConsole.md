@@ -36,5 +36,5 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-[WinSCP reference:](https://winscp.net/eng/docs/commandline#scripting)
+[WinSCP reference](https://winscp.net/eng/docs/commandline#scripting)
 
