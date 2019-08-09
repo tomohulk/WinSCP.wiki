@@ -6,7 +6,7 @@ Configures automatic resume/transfer to temporary filename.
 ## SYNTAX
 
 ```
-New-WinSCPTransferResumeSupport [-State <TransferResumeSupportState>] [-Threshold <Int32>] [-WhatIf] [-Confirm]
+New-WinSCPTransferResumeSupport [-Confirm] [-State <TransferResumeSupportState>] [-Threshold <Int32>] [-WhatIf]
  [<CommonParameters>]
 ```
 
@@ -42,7 +42,8 @@ Accept wildcard characters: False
 ```
 
 ### -State
-{{Fill State Description}}
+Sets what files will be transferred with resume support/to temporary filename.
+Use TransferResumeSupportState.Default for built-in default (currently all files above 100 KB), TransferResumeSupportState.On for all files, TransferResumeSupportState.Off for no file (turn off) or TransferResumeSupportState.Smart.
 
 ```yaml
 Type: TransferResumeSupportState
@@ -90,16 +91,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### None
-
 ## OUTPUTS
 
 ### WinSCP.TransferResumeSupport
-
 ## NOTES
 
 ## RELATED LINKS

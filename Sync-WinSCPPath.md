@@ -6,9 +6,9 @@ Synchronizes directories.
 ## SYNTAX
 
 ```
-Sync-WinSCPPath -WinSCPSession <Session> -Mode <SynchronizationMode> [[-LocalPath] <String>]
- [[-RemotePath] <String>] [-Remove] [-Mirror] [-Criteria <SynchronizationCriteria>]
- [-TransferOptions <TransferOptions>] [<CommonParameters>]
+Sync-WinSCPPath [[-LocalPath] <String>] [[-RemotePath] <String>] [-Criteria <SynchronizationCriteria>]
+ [-Mirror] -Mode <SynchronizationMode> [-Remove] [-TransferOptions <TransferOptions>] -WinSCPSession <Session>
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -172,16 +172,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### WinSCP.Session
-
 ## OUTPUTS
 
 ### WinSCP.SynchronizationResult
-
 ## NOTES
 
 ## RELATED LINKS

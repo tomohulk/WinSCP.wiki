@@ -6,9 +6,9 @@ This is the main interface class of the WinSCP assembly.
 ## SYNTAX
 
 ```
-New-WinSCPSession -SessionOption <SessionOptions> [-AdditionalExecutableArguments <String>]
- [-DebugLogLevel <Int32>] [-DebugLogPath <String>] [-ExecutableProcessCredential <PSCredential>]
- [-ReconnectTime <TimeSpan>] [-SessionLogPath <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-WinSCPSession [-AdditionalExecutableArguments <String>] [-Confirm] [-DebugLogLevel <Int32>]
+ [-DebugLogPath <String>] [-ExecutableProcessCredential <PSCredential>] [-ReconnectTime <TimeSpan>]
+ [-SessionLogPath <String>] -SessionOption <SessionOptions> [-WhatIf] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -187,16 +187,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### WinSCP.SessionOptions
-
 ## OUTPUTS
 
 ### WinSCP.Session
-
 ## NOTES
 
 ## RELATED LINKS

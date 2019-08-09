@@ -6,9 +6,9 @@ Represents *nix-style remote file permissions.
 ## SYNTAX
 
 ```
-New-WinSCPItemPermission [-GroupExecute] [-GroupRead] [-GroupWrite] [-Numeric <Int32>] [-Octal <String>]
- [-OtherExecute] [-OtherRead] [-OtherWrite] [-SetGid] [-SetUid] [-Sticky] [-Text <String>] [-UserExecute]
- [-UserRead] [-UserWrite] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-WinSCPItemPermission [-Confirm] [-GroupExecute] [-GroupRead] [-GroupWrite] [-Numeric <Int32>]
+ [-Octal <String>] [-OtherExecute] [-OtherRead] [-OtherWrite] [-SetGid] [-SetUid] [-Sticky] [-Text <String>]
+ [-UserExecute] [-UserRead] [-UserWrite] [-WhatIf] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -321,16 +321,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### None
-
 ## OUTPUTS
 
 ### WinSCP.FilePermissions
-
 ## NOTES
 
 ## RELATED LINKS

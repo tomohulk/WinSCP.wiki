@@ -6,7 +6,7 @@ Scans a fingerprint of SSH server public key (host key) or FTPS/WebDAVS TLS cert
 ## SYNTAX
 
 ```
-Get-WinSCPHostKeyFingerprint -SessionOption <SessionOptions[]> -Algorithm <String> [<CommonParameters>]
+Get-WinSCPHostKeyFingerprint -Algorithm <String> -SessionOption <SessionOptions[]> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -17,7 +17,7 @@ Scans a fingerprint of SSH server public key (host key) or FTPS/WebDAVS TLS cert
 ### EXAMPLE 1
 ```
 PS C:\> $sessionOption = New-WinSCPSessionOption -HostName ftp.dotps1.github.io
-PS C:\> $sshHostKeyFingerprint = Get-WinSCPHostKeyFingerprint -SessionOption $sessionOption
+PS C:\> $sshHostKeyFingerprint = Get-WinSCPHostKeyFingerprint -SessionOption $sessionOption -Algorithm SHA-256
 PS C:\> $sessionOption.SshHostKeyFingerprint = $sshHostKeyFingerprint
 PS C:\> New-WinSCPSession -SessionOption $sessionOption
 
@@ -88,16 +88,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### WinSCP.SessionOptions[]
-
 ## OUTPUTS
 
 ### System.String
-
 ## NOTES
 
 ## RELATED LINKS

@@ -6,12 +6,12 @@ Defines information to allow an automatic connection and authentication of the s
 ## SYNTAX
 
 ```
-New-WinSCPSessionOption [-Credential <PSCredential>] [-FtpMode <FtpMode>] [-FtpSecure <FtpSecure>]
+New-WinSCPSessionOption [-Confirm] [-Credential <PSCredential>] [-FtpMode <FtpMode>] [-FtpSecure <FtpSecure>]
  [-GiveUpSecurityAndAcceptAnySshHostKey] [-GiveUpSecurityAndAcceptAnyTlsHostCertificate] -HostName <String>
- [-PortNumber <Int32>] [-Protocol <Protocol>] [-SecurePrivateKeyPassphrase <SecureString>]
- [-SshHostKeyFingerprint <String[]>] [-SshPrivateKeyPath <String>] [-TlsClientCertificatePath <String>]
- [-TlsHostCertificateFingerprint <String>] [-Timeout <TimeSpan>] [-WebdavSecure] [-WebdavRoot <String>]
- [-RawSetting <Hashtable>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-PortNumber <Int32>] [-Protocol <Protocol>] [-RawSetting <Hashtable>]
+ [-SecurePrivateKeyPassphrase <SecureString>] [-SshHostKeyFingerprint <String[]>] [-SshPrivateKeyPath <String>]
+ [-Timeout <TimeSpan>] [-TlsClientCertificatePath <String>] [-TlsHostCertificateFingerprint <String>]
+ [-WebdavRoot <String>] [-WebdavSecure] [-WhatIf] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -243,7 +243,7 @@ Accept wildcard characters: False
 ```
 
 ### -SecurePrivateKeyPassphrase
-{{Fill SecurePrivateKeyPassphrase Description}}
+Encrypted passphrase for encrypted private keys and client certificates.
 
 ```yaml
 Type: SecureString
@@ -382,16 +382,14 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
 ### System.String[]
-
 ## OUTPUTS
 
 ### WinSCP.SessionOptions
-
 ## NOTES
 
 ## RELATED LINKS

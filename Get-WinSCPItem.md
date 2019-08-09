@@ -6,11 +6,11 @@ Retrieves information about remote file.
 ## SYNTAX
 
 ```
-Get-WinSCPItem -WinSCPSession <Session> [-Path] <String[]> [-Filter <String>] [<CommonParameters>]
+Get-WinSCPItem [-Path] <String[]> [-Filter <String>] -WinSCPSession <Session> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Retrieves information about remote file.
+Retrieves information about remote file.s
 
 ## EXAMPLES
 
@@ -53,7 +53,8 @@ PS C:\> Remove-WinSCPSession
 ## PARAMETERS
 
 ### -Filter
-@{Text=}
+Windows wildcard to filter files.
+To select all files, use null.
 
 ```yaml
 Type: String
@@ -98,7 +99,7 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
@@ -108,7 +109,6 @@ System.String\[\]
 ## OUTPUTS
 
 ### WinSCP.RemoteFileInfo
-
 ## NOTES
 
 ## RELATED LINKS

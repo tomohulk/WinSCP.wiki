@@ -6,8 +6,8 @@ Uploads one or more files from local directory to remote directory.
 ## SYNTAX
 
 ```
-Send-WinSCPItem -WinSCPSession <Session> [-LocalPath] <String[]> [[-RemotePath] <String>] [-Remove]
- [-TransferOptions <TransferOptions>] [<CommonParameters>]
+Send-WinSCPItem [-LocalPath] <String[]> [[-RemotePath] <String>] [-Remove] [-TransferOptions <TransferOptions>]
+ -WinSCPSession <Session> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -132,7 +132,7 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
@@ -142,7 +142,6 @@ System.String\[\]
 ## OUTPUTS
 
 ### WinSCP.TransferOperationResult
-
 ## NOTES
 
 ## RELATED LINKS

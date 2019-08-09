@@ -6,8 +6,8 @@ Downloads one or more files from remote directory to local directory.
 ## SYNTAX
 
 ```
-Receive-WinSCPItem -WinSCPSession <Session> [-RemotePath] <String[]> [[-LocalPath] <String>] [-Remove]
- [-TransferOptions <TransferOptions>] [<CommonParameters>]
+Receive-WinSCPItem [-RemotePath] <String[]> [[-LocalPath] <String>] [-Remove]
+ [-TransferOptions <TransferOptions>] -WinSCPSession <Session> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -130,7 +130,7 @@ Accept wildcard characters: False
 ```
 
 ### CommonParameters
-This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
@@ -140,7 +140,6 @@ System.String\[\]
 ## OUTPUTS
 
 ### WinSCP.TransferOperationResult
-
 ## NOTES
 
 ## RELATED LINKS
