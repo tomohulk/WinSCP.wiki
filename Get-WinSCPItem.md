@@ -1,7 +1,7 @@
 # Get-WinSCPItem
 
 ## SYNOPSIS
-Retrieves information about remote file.
+Retrieves information about remote files.
 
 ## SYNTAX
 
@@ -10,7 +10,7 @@ Get-WinSCPItem [-Path] <String[]> [-Filter <String>] -WinSCPSession <Session> [<
 ```
 
 ## DESCRIPTION
-Retrieves information about remote file.s
+Retrieves information about remote files.
 
 ## EXAMPLES
 
